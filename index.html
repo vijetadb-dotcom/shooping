@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub | Online Clothing Store</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold fs-3 text-warning" href="#">
+                StyleHub
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <a class="nav-link active bg-warning text-dark rounded px-3" href="index.html">
+                        Home
+                    </a>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="men.html">Men</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="women.html">Women</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="kids.html">Kids</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="offers.html">Offers</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            🛒 Cart <span class="badge"></span>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
+
+
+<div id="fashionSlider" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#fashionSlider" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#fashionSlider" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#fashionSlider" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="banner1.jpg" class="d-block w-100" alt="Summer Collection">
+            <div class="carousel-caption d-none d-md-block">
+                <h1 class="fw-bold">Summer Collection 2026</h1>
+                <p>Discover the latest fashion trends.</p>
+                <a href="#" class="btn btn-warning btn-lg">Shop Now</a>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="banner2.jpg" class="d-block w-100" alt="Winter Collection">
+            <div class="carousel-caption d-none d-md-block">
+                <h1 class="fw-bold">Flat 50% OFF</h1>
+                <p>Limited Time Offer on Premium Brands.</p>
+                <a href="#" class="btn btn-warning btn-lg">Explore</a>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="banner3.jpg" class="d-block w-100" alt="New Arrivals">
+            <div class="carousel-caption d-none d-md-block">
+                <h1 class="fw-bold">New Arrivals</h1>
+                <p>Fresh Styles for Every Occasion.</p>
+                <a href="#" class="btn btn-warning btn-lg">Buy Now</a>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#fashionSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#fashionSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+<section class="container py-5">
+
+    <h2 class="text-center fw-bold mb-5">
+        Shop by Category
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-lg-3 col-md-6">
+            <div class="card shadow">
+                <img src="men.jpg" class="card-img-top" alt="Men" style="height: 550px;">
+                <div class="card-body text-center">
+                    <h4 class="card-title">Men</h4>
+                    <p class="card-text">Explore stylish shirts, jeans and jackets.</p>
+                    <a href="men.html" class="btn btn-dark w-100">Shop Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+            <div class="card shadow">
+                <img src="women.jpg" class="card-img-top" alt="Women" style="height: 550px;">
+                <div class="card-body text-center">
+                    <h4 class="card-title">Women</h4>
+                    <p class="card-text">Discover trendy dresses and fashion wear.</p>
+                    <a href="women.html" class="btn btn-dark w-100">Shop Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+            <div class="card shadow">
+                <img src="kids.jpg" class="card-img-top" alt="Kids" style="height: 550px;">
+                <div class="card-body text-center">
+                    <h4 class="card-title">Kids</h4>
+                    <p class="card-text">Cute and comfortable clothing for kids.</p>
+                    <a href="kids.html" class="btn btn-dark w-100">Shop Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+            <div class="card shadow">
+                <img src="accessories.jpg" class="card-img-top" alt="Accessories" style="height: 550px;">
+                <div class="card-body text-center">
+                    <h4 class="card-title">Accessories</h4>
+                    <p class="card-text">Bags, watches, sunglasses and many more.</p>
+                    <a href="#" class="btn btn-dark w-100">Shop Now</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container py-5">
+
+    <h2 class="text-center fw-bold mb-5">
+        Featured Products
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-lg-3 col-md-6">
+            <div class="card shadow h-100">
+                <img src="product1.jpg" class="card-img-top" alt="T-Shirt">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Men's T-Shirt</h5>
+
+                    <p>
+                        <span class="text-decoration-line-through text-muted">₹1499</span>
+                        <span class="text-danger fw-bold"> ₹999</span>
+                    </p>
+
+                    <button class="btn btn-dark w-100">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+            <div class="card shadow h-100">
+                <img src="product2.jpg" class="card-img-top" alt="Dress">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Women's Dress</h5>
+
+                    <p>
+                        <span class="text-decoration-line-through text-muted">₹2499</span>
+                        <span class="text-danger fw-bold"> ₹1799</span>
+                    </p>
+
+                    <button class="btn btn-dark w-100">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+            <div class="card shadow h-100">
+                <img src="product3.jpg" class="card-img-top" alt="Kids">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Kids Wear</h5>
+
+                    <p>
+                        <span class="text-decoration-line-through text-muted">₹1299</span>
+                        <span class="text-danger fw-bold"> ₹899</span>
+                    </p>
+
+                    <button class="btn btn-dark w-100">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+            <div class="card shadow h-100">
+                <img src="product4.jpg" class="card-img-top" alt="Handbag">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Leather Handbag</h5>
+
+                    <p>
+                        <span class="text-decoration-line-through text-muted">₹2999</span>
+                        <span class="text-danger fw-bold"> ₹2199</span>
+                    </p>
+
+                    <button class="btn btn-dark w-100">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container-fluid bg-dark text-white py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <img src="offer.jpg" class="img-fluid rounded" alt="Offer">
+
+            </div>
+
+            <div class="col-lg-6 text-center">
+
+                <h1 class="display-4 fw-bold text-warning">
+                    Flat 50% OFF
+                </h1>
+
+                <h3>On New Fashion Collection</h3>
+
+                <p class="lead">
+                    Upgrade your wardrobe with the latest styles.
+                    Limited Time Offer!
+                </p>
+
+                <a href="#" class="btn btn-warning btn-lg">
+                    Shop Now
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="container py-5">
+
+    <h2 class="text-center fw-bold mb-5">
+        Customer Reviews
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card shadow">
+
+                <div class="card-body text-center">
+
+                    <p>
+                        Amazing quality clothes and very fast delivery.
+                    </p>
+
+                    <h5>- Rahul Sharma</h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow">
+
+                <div class="card-body text-center">
+
+                    <p>
+                        Loved the dresses. Excellent fabric quality.
+                    </p>
+
+                    <h5>- Priya Patel</h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow">
+
+                <div class="card-body text-center">
+
+                    <p>
+                        Best online shopping experience.
+                    </p>
+
+                    <h5>- Aman Verma</h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="bg-dark text-white pt-5 pb-3">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <h3 class="text-warning">StyleHub</h3>
+
+                <p>
+                    Your one-stop destination for trendy fashion, premium quality, and affordable prices.
+                </p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h4>Quick Links</h4>
+
+                <ul class="list-unstyled">
+
+                    <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="men.html" class="text-white text-decoration-none">Men</a></li>
+                    <li><a href="women.html" class="text-white text-decoration-none">Women</a></li>
+                    <li><a href="kids.html" class="text-white text-decoration-none">Kids</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h4>Contact</h4>
+
+                <p> Mumbai, India</p>
+                <p> +91 9876543210</p>
+                <p> stylehub@gmail.com</p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="text-center mb-0">
+            © 2026 StyleHub. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
